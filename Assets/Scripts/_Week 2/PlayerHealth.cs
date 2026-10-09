@@ -66,11 +66,10 @@ public class PlayerHealth : MonoBehaviour
     private void Start()
     {
         // TODO: Set the player's current health to their maximum health.
-
-
+        currentHP = maxHP;
 
         // TODO: Print the player's starting health to the Console.
-
+        Debug.Log("Health" + currentHP);
 
 
         if (movement == null)
@@ -146,10 +145,10 @@ public class PlayerHealth : MonoBehaviour
             healthSlider.minValue = 0;
 
             // TODO: Set the slider's maximum value to the player's maximum health.
-            healthSlider.maxValue = 0;
+            healthSlider.maxValue = maxHP;
 
             // TODO: Set the slider's current value to the player's current health.
-            healthSlider.value = 0;
+            healthSlider.value = currentHP;
         }
     }
 
@@ -158,10 +157,10 @@ public class PlayerHealth : MonoBehaviour
         if (useHealthSlider == true && healthSlider != null)
         {
             // TODO: Set the slider's maximum value to the player's maximum health.
-            healthSlider.maxValue = 0;
+            healthSlider.maxValue = maxHP;
 
             // TODO: Set the slider's current value to the player's current health.
-            healthSlider.value = 0;
+            healthSlider.value = currentHP;
         }
 
         if (useHealthText == true && healthText != null)
@@ -175,12 +174,12 @@ public class PlayerHealth : MonoBehaviour
         // TODO: Give damageAmount a random value between
         // minimumDebugDamage and maximumDebugDamage.
         // Include both the minimum and maximum values.
-        int damageAmount = 0;
+        int damageAmount = Random.Range(minimumDebugDamage, maximumDebugDamage +1);
 
 
 
         // TODO: Print the randomly generated damage amount to the Console.
-
+        Debug.Log("Damage" + damageAmount);
 
 
         TakeDamage(damageAmount);
@@ -191,12 +190,12 @@ public class PlayerHealth : MonoBehaviour
         // TODO: Give healAmount a random value between
         // minimumDebugHeal and maximumDebugHeal.
         // Include both the minimum and maximum values.
-        int healAmount = 0;
+        int healAmount = Random.Range(minimumDebugHeal, maximumDebugHeal + 1);
 
 
 
         // TODO: Print the randomly generated healing amount to the Console.
-
+        Debug.Log("Heal" + healAmount);
 
 
         Heal(healAmount);
