@@ -209,18 +209,19 @@ public class PlayerHealth : MonoBehaviour
         }
 
         // TODO: Subtract the damage amount from the player's current health.
-
+        currentHP -= amount;
 
 
         // TODO: Check whether the player's health is below zero.
         // If it is, set the player's health to zero.
-
+        if(currentHP < 0) 
+            { currentHP = 0; }
 
 
         // TODO: If debug logs are enabled, print the amount of damage taken
         // and the player's current health.
-
-
+        if (showDebugLogs == true)
+            { Debug.Log("PlayerHealth: took damage" + amount + "Health:" + currentHP + "/" + maxHP); }
 
         UpdateHealthUI();
         PlayDamageSound();
@@ -244,17 +245,19 @@ public class PlayerHealth : MonoBehaviour
         }
 
         // TODO: Add the healing amount to the player's current health.
-
+        currentHP += amount;
 
 
         // TODO: Check whether the player's health is greater than maxHP.
         // If it is, set it back to maxHP.
-
+        if (currentHP > maxHP)
+         { currentHP = maxHP; }
 
 
         // TODO: If debug logs are enabled, print the amount healed
         // and the player's current health.
-
+        if (showDebugLogs == true)
+            { Debug.Log("PlayerHealth: healed" + amount + "Health:" + currentHP + "/" + maxHP); }
 
 
         UpdateHealthUI();
