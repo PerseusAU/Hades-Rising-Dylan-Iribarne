@@ -41,7 +41,7 @@ public class SingleMeleeAutoAttack : MonoBehaviour
         // If it is, get the SpriteRenderer from this GameObject or its children.
         if (playerSpriteRenderer == null)
         {
-            playerSpriteRenderer = GetComponent<SpriteRenderer>();
+            playerSpriteRenderer = GetComponentInChildren<SpriteRenderer>();
         }
 
 

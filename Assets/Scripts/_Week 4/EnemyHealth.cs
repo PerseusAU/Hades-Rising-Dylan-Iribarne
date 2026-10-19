@@ -158,8 +158,10 @@ public class EnemyHealth : MonoBehaviour
 
         // TODO: If debug logs are enabled,
         // print the damage taken and current health.
-        Debug.Log("Enenmy took:" + debugDamageAmount + "damage" + "Health Remaining" + currentHP);
-
+        if (showDebugLogs == true)
+        {
+            Debug.Log("Enenmy took:" + debugDamageAmount + "damage" + "Health Remaining" + currentHP);
+        }
 
 
         // TODO: Call the function that plays the enemy's hit feedback.
