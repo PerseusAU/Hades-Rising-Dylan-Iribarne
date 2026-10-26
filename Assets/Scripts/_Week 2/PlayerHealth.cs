@@ -224,6 +224,7 @@ public class PlayerHealth : MonoBehaviour
             { Debug.Log("PlayerHealth: took damage" + amount + "Health:" + currentHP + "/" + maxHP); }
 
         UpdateHealthUI();
+
         PlayDamageSound();
 
         if (useHitFlash == true)
@@ -231,7 +232,7 @@ public class PlayerHealth : MonoBehaviour
             StartHitFlash();
         }
 
-        if (currentHP <= 0)
+        if (currentHP == 0)
         {
             Die();
         }

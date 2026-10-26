@@ -79,7 +79,7 @@ public class PlayerExperience : MonoBehaviour
     public void AddXP(int amount)
     {
         // TODO: Add amount to the player's current XP.
-        AddXP(amount);
+        currentXP += amount;
 
 
         // TODO: Check whether the player has enough XP to level up.

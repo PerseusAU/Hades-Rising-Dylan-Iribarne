@@ -172,6 +172,7 @@ public class EnemyHealth : MonoBehaviour
         // If it is, call the Die function.
         if (currentHP <= 0)
         {
+            Debug.Log("Enemy died.");
             Die();
         }
     }
