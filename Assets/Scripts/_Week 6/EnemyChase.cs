@@ -123,13 +123,13 @@ public class EnemyChase : MonoBehaviour
         if (moveDirection.x > 0f)
         {
             // TODO: Set flipX so the enemy faces right.
-            spriteRenderer.flipX = !faceRightByDefault;
+            spriteRenderer.flipX = faceRightByDefault;
 
         }
         else if (moveDirection.x < 0f)
         {
             // TODO: Set flipX so the enemy faces left.
-            spriteRenderer.flipX = faceRightByDefault;
+            spriteRenderer.flipX = !faceRightByDefault;
 
         }
     }

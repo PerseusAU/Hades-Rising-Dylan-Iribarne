@@ -53,7 +53,7 @@ public class PlayerHealthTouchEffect : MonoBehaviour
 
         // TODO: Check whether playerHealth is null.
         // If it is, stop this function.
-        if (playerHealth != null)
+        if (playerHealth == null)
         {
             return;
         }

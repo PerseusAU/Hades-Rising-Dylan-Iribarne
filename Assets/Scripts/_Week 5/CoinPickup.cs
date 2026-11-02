@@ -32,7 +32,7 @@ public class CoinPickup : MonoBehaviour
         // TODO: Check whether the object that entered the trigger
         // has the Player tag.
         // If it does not, stop this function.
-        if (other.CompareTag("Player"))
+        if (!other.CompareTag("Player"))
         {
             return;
         }
