@@ -18,7 +18,7 @@ GameObject:
   - component: {fileID: 8727790617358348626}
   - component: {fileID: 3460540181480415754}
   m_Layer: 0
-  m_Name: Spawner
+  m_Name: Spawner_Fury
   m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

@@ -311,7 +311,7 @@ public class EnemySpawner : MonoBehaviour
 
 
         // TODO: Add enemyObject to the spawnedEnemies collection.
-
+        spawnedEnemies.Add(enemyObject);
 
 
         // TODO: Call PlaySpawnFeedback and give it spawnPosition.
@@ -332,20 +332,26 @@ public class EnemySpawner : MonoBehaviour
         for (int i = 0; i < spawnedEnemies.Count; i++)
         {
             // TODO: Check that the enemy at position i is not null.
-
-
-
+            if (spawnedEnemies[i] != null)
+            {
             // TODO: Destroy the enemy at position i.
+                Destroy(spawnedEnemies[i]);
+            }
+
+
 
 
         }
 
         // TODO: Clear the spawnedEnemies collection.
-
+        spawnedEnemies.Clear();
 
 
         // TODO: If debug logs are enabled, print that all spawned enemies were destroyed.
-
+        if (showDebugLogs == true)
+        {
+            Debug.Log("EnemySpawner: Destroyed all spawned enemies");
+        }
 
     }
 
