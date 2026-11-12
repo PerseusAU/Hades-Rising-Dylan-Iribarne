@@ -59,8 +59,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -82,7 +80,6 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
@@ -110,7 +107,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
   m_PlayOnAwake: 1
-  m_Volume: 1
+  m_Volume: 0.06
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -302,14 +299,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemySpawner
   enemyPrefab: {fileID: 8207825158515281786, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
-  spawnInterval: 2
-  spawnRadius: 1.5
+  spawnInterval: 3.4
+  spawnRadius: 4.69
   animator: {fileID: 4246964604721713052}
   playIdleAnimationOnStart: 1
   idleAnimationName: Idle
   spawnParticlePrefab: {fileID: 2691316122932064202, guid: 5d4a0bb52a7c591418163a84030a753f, type: 3}
   spawnParticleLifetime: 2
-  spawnSound: {fileID: 8300000, guid: c60db35fce018ae42b3c2c904abb0472, type: 3}
+  spawnSound: {fileID: 8300000, guid: fae76ce72903fe9459796b82911852ba, type: 3}
   audioSource: {fileID: 7460203533906936313}
   gameManager: {fileID: 0}
   spawningEnabled: 1
