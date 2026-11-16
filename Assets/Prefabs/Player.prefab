@@ -407,7 +407,7 @@ Rigidbody2D:
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
@@ -504,18 +504,19 @@ MonoBehaviour:
   useDeathAnimation: 1
   deathAnimationName: Death
   deathDelay: 1.2
-  gameOverUI: {fileID: 0}
-  pauseOnDeath: 1
   disableMovementOnDeath: 1
   disableAttackOnDeath: 1
   movement: {fileID: 0}
   meleeAutoAttack: {fileID: 0}
+  gameManager: {fileID: 0}
   enableDebugKeys: 1
   showDebugLogs: 1
   debugDamageKey: 25
-  debugDamageAmount: 1
+  minimumDebugDamage: 1
+  maximumDebugDamage: 3
   debugHealKey: 26
-  debugHealAmount: 1
+  minimumDebugHeal: 1
+  maximumDebugHeal: 3
 --- !u!114 &8667591997282453061
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -538,6 +539,7 @@ MonoBehaviour:
   enableDebugKeys: 1
   debugXpAmount: 1
   debugKey: 24
+  gameOverLevelText: {fileID: 0}
 --- !u!114 &3829824428525352384
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -561,6 +563,7 @@ MonoBehaviour:
   debugSpendAmount: 5
   addMoneyKey: 27
   spendMoneyKey: 28
+  gameOverMoneyText: {fileID: 0}
 --- !u!114 &8494038984796728227
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -582,6 +585,7 @@ MonoBehaviour:
   debugAddAmount: 1
   addKillKey: 16
   resetKillsKey: 36
+  gameOverKillsText: {fileID: 0}
 --- !u!114 &732276342429816324
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -594,29 +598,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ce77396f08876d34eaac4cf55d8ca39a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SingleMeleeAutoAttack
-  movement: {fileID: 1948031967530412625}
   slashPrefab: {fileID: 5884366361490614676, guid: 9ddeee9b8ffc7d24fb2b021be4ea7d20, type: 3}
-  weaponName: Sword
-  weaponLevel: 1
-  baseDamage: 5
-  damagePerLevel: 2
-  baseCooldown: 1
-  cooldownPerLevel: -0.1
-  slashDistance: 1.25
-  minAimMagnitude: 0.1
-  baseSlashScale: 1
-  scalePerLevel: 0.025
-  distancePerLevel: 0.025
-  useMouseAim: 1
-  lastAimDirection: {x: 1, y: 0}
-  autoAttackEnabled: 1
-  enableDebugKeys: 1
+  playerSpriteRenderer: {fileID: 5232989873491534599}
+  animator: {fileID: 0}
+  useAttackAnimation: 1
+  attackTriggerName: Attack
+  facingRight: 1
+  faceRightByDefault: 1
+  attacksEnabled: 1
+  damage: 5
+  cooldown: 1
+  slashOffsetX: 2
+  slashOffsetY: 0
+  flipSlashWhenFacingLeft: 1
   showDebugLogs: 1
-  fireOnceKey: 20
-  levelUpKey: 21
-  levelDownKey: 22
-  allowLevelDownInDebug: 1
-  debugCurrentCooldown: 0
+  attackTimer: 0
 --- !u!95 &6606969195739813279
 Animator:
   serializedVersion: 7
@@ -782,6 +778,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5991272907842106086}
   - component: {fileID: 5232989873491534599}
+  - component: {fileID: 3239984985821768729}
   m_Layer: 0
   m_Name: PlayerVisuals
   m_TagString: Untagged
@@ -799,7 +796,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.5, y: 1.5, z: 1.5}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2708514085674736062}
@@ -824,8 +821,6 @@ SpriteRenderer:
   m_RayTracingAccelStructBuildFlagsOverride: 0
   m_RayTracingAccelStructBuildFlags: 1
   m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -847,11 +842,10 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Sprite: {fileID: 2993172375036215164, guid: 3b34bda15251f4f49b6dc9b6876ee483, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -862,3 +856,25 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!95 &3239984985821768729
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8586652477184891566}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 0d710ca692a49ed4c9284df68da0ada2, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0

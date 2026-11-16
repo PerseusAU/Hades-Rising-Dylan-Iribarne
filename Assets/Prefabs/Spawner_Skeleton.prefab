@@ -18,7 +18,7 @@ GameObject:
   - component: {fileID: 8727790617358348626}
   - component: {fileID: 3460540181480415754}
   m_Layer: 0
-  m_Name: Spawner_Fury
+  m_Name: Spawner_Skeleton
   m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -299,8 +299,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemySpawner
   enemyPrefab: {fileID: 8207825158515281786, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
-  spawnInterval: 3.4
-  spawnRadius: 4.69
+  spawnInterval: 5.5
+  spawnRadius: 1.19
   animator: {fileID: 4246964604721713052}
   playIdleAnimationOnStart: 1
   idleAnimationName: Idle
@@ -329,7 +329,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5a72a0579e2e0ea44b45900aaa9d8e55, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  maxHP: 20
+  maxHP: 10
   currentHP: 0
   xpReward: 5
   moneyReward: 1

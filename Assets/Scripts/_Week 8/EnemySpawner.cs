@@ -62,7 +62,7 @@ public class EnemySpawner : MonoBehaviour
         // If it is, find the GameManager in the scene.
         if (gameManager == null)
         {
-            GetComponent<GameManager>();
+           gameManager =  FindFirstObjectByType<GameManager>();
         }
 
     }
@@ -207,7 +207,7 @@ public class EnemySpawner : MonoBehaviour
         // If it was:
         // - Toggle spawningEnabled between true and false.
         // - Print the new value if debug logs are enabled.
-        if (Keyboard.current.pKey.isPressed == true)
+        if (Keyboard.current.pKey.wasPressedThisFrame == true)
         {
             if (spawningEnabled == true)
             {
@@ -235,7 +235,7 @@ public class EnemySpawner : MonoBehaviour
         // If it was:
         // - Call SpawnEnemy.
         // - Print a debug message if debug logs are enabled.
-        if (Keyboard.current.oKey.isPressed == true)
+        if (Keyboard.current.oKey.wasPressedThisFrame == true)
         {
             SpawnEnemy();
 
@@ -248,7 +248,7 @@ public class EnemySpawner : MonoBehaviour
 
         // TODO: Check whether destroyEnemiesKey was pressed.
         // If it was, call DestroySpawnedEnemies.
-        if (Keyboard.current.iKey.isPressed == true)
+        if (Keyboard.current.iKey.wasPressedThisFrame == true)
         {
             DestroySpawnedEnemies();
         }
@@ -268,7 +268,6 @@ public class EnemySpawner : MonoBehaviour
         }
 
     }
-
     public void SpawnerDestroyed()
     {
         // TODO: Check that gameManager is not null.
