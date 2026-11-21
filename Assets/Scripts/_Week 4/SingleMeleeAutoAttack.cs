@@ -185,7 +185,7 @@ public class SingleMeleeAutoAttack : MonoBehaviour
             // If it exists, set its flipX value based on facingRight.
             if (slashRenderer != null)
             {
-                slashRenderer.flipX = true;
+                slashRenderer.flipX = facingRight;
             }
 
         }

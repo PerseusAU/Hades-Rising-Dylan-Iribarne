@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 22383440468080691}
   - component: {fileID: 1739319398910521133}
   - component: {fileID: 6277732720855360662}
+  - component: {fileID: -7790527235256403218}
   m_Layer: 0
   m_Name: Health Pick up
   m_TagString: Untagged
@@ -79,11 +80,11 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_Sprite: {fileID: 4821341742569246818, guid: 20fc8608d8122754e96c114108ec240f, type: 3}
-  m_Color: {r: 0.15217757, g: 1, b: 0, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 0.6, y: 0.58}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -128,7 +129,7 @@ BoxCollider2D:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
     oldSize: {x: 0.6, y: 0.58}
-    newSize: {x: 1, y: 1}
+    newSize: {x: 0.6, y: 0.58}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
@@ -154,3 +155,25 @@ MonoBehaviour:
   touchParticlePrefab: {fileID: 0}
   particleLifetime: 2
   showDebugLogs: 1
+--- !u!95 &-7790527235256403218
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8700459665397676092}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 855661cbbbbfb094a9b047ac2f42d1e7, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0

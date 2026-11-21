@@ -152,14 +152,15 @@ public class GameManager : MonoBehaviour
         {
             Debug.Log("GameManager: Spawners Remaining:" + spawnerCount);
         }
-
+//This adds a chedck each time a spawner dies,
+//If spawner count is 0 the portal to level 2 will spawn
         if (spawnerCount <= 0)
         {
             isLevelCompleting = true;
             SpawnPortal();
         }
     }
-
+    // Function to spawn level 2 portal
     private void SpawnPortal()
     {
         if (portalPrefab != null)

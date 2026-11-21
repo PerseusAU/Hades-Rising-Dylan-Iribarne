@@ -28,9 +28,21 @@ public class MeleeSlash : MonoBehaviour
 
     private void Start()
     {
-        // Remove the slash after its lifetime has passed.
+        Animator anim = GetComponentInChildren<Animator>();
+        if (anim != null && anim.runtimeAnimatorController != null && anim.runtimeAnimatorController.animationClips.Length > 0)
+        {
+            anim.Update(0f); // Force Animator to evaluate on the first frame
+            AnimatorStateInfo stateInfo = anim.GetCurrentAnimatorStateInfo(0);
+            float totalSpeed = stateInfo.speed * stateInfo.speedMultiplier;
+            if (totalSpeed <= 0f) totalSpeed = 1f;
+
+            lifetime = anim.runtimeAnimatorController.animationClips[0].length / totalSpeed;
+        }
+
         Destroy(gameObject, lifetime);
     }
+
+
 
     public void Initialize(int damageAmount)
     {
