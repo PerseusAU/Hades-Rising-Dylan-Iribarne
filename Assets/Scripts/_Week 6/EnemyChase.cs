@@ -33,7 +33,7 @@ public class EnemyChase : MonoBehaviour
         // If it is, get the Animator component from this GameObject.
         if (animator == null)
         {
-            animator = GetComponent<Animator>();
+            animator = GetComponentInChildren<Animator>();
         }
 
 

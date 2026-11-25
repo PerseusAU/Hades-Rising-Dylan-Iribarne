@@ -692,6 +692,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 8920733270119472732, guid: 5321946108876674e969b3bfb89c0b53, type: 3}
+      propertyPath: animator
+      value: 
+      objectReference: {fileID: 1238457391}
+    - target: {fileID: 8920733270119472732, guid: 5321946108876674e969b3bfb89c0b53, type: 3}
+      propertyPath: deathDelay
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -63810,6 +63818,11 @@ PolygonCollider2D:
       - {x: 4.0482235, y: 3.011362}
       - {x: 3.9041529, y: 4.5055223}
   m_UseDelaunayMesh: 0
+--- !u!95 &1238457391 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 3239984985821768729, guid: 5321946108876674e969b3bfb89c0b53, type: 3}
+  m_PrefabInstance: {fileID: 538083391}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1239168029
 GameObject:
   m_ObjectHideFlags: 0

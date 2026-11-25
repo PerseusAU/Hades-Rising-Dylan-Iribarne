@@ -1,25 +1,31 @@
 fileFormatVersion: 2
-guid: 3b34bda15251f4f49b6dc9b6876ee483
+guid: edd935a4097d49f46b5abdc691d328a7
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 2993172375036215164
-    second: MC - idle 1_0
+      213: -3228531860759255266
+    second: MC Idle Sheet_0
   - first:
-      213: -5039019881720508396
-    second: MC - idle 1_1
+      213: 6718056721683855188
+    second: MC Idle Sheet_1
   - first:
-      213: -3053420412873021859
-    second: MC - idle 1_2
+      213: -1167565503976769373
+    second: MC Idle Sheet_2
   - first:
-      213: -5034587577441981195
-    second: MC - idle 1_3
+      213: 2343275417449698535
+    second: MC Idle Sheet_3
   - first:
-      213: 2577343242863213814
-    second: MC - idle 1_4
+      213: -8935350099387419083
+    second: MC Idle Sheet_4
   - first:
-      213: -590758675148713610
-    second: MC - idle 1_5
+      213: 3502291026289781236
+    second: MC Idle Sheet_5
+  - first:
+      213: -269440949225956931
+    second: MC Idle Sheet_6
+  - first:
+      213: -6349672882231410322
+    second: MC Idle Sheet_7
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -111,122 +117,17 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: Android
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WindowsStoreApps
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: MC - idle 1_0
+      name: MC Idle Sheet_0
       rect:
         serializedVersion: 2
-        x: 51
-        y: 124
-        width: 34
-        height: 86
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: c7fbb85aa62e98920800000000000000
-      internalID: 2993172375036215164
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: MC - idle 1_1
-      rect:
-        serializedVersion: 2
-        x: 175
-        y: 124
-        width: 34
-        height: 86
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4101bed8d1ec11ab0800000000000000
-      internalID: -5039019881720508396
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: MC - idle 1_2
-      rect:
-        serializedVersion: 2
-        x: 299
-        y: 124
-        width: 34
-        height: 85
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: d56e6ccef4210a5d0800000000000000
-      internalID: -3053420412873021859
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: MC - idle 1_3
-      rect:
-        serializedVersion: 2
-        x: 51
+        x: 14
         y: 0
-        width: 34
-        height: 85
+        width: 160
+        height: 188
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -235,20 +136,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5fce9ffc54d812ab0800000000000000
-      internalID: -5034587577441981195
+      spriteID: e17e96dc063f133d0800000000000000
+      internalID: -3228531860759255266
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: MC - idle 1_4
+      name: MC Idle Sheet_1
       rect:
         serializedVersion: 2
-        x: 175
+        x: 202
         y: 0
-        width: 34
-        height: 86
+        width: 160
+        height: 188
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -257,20 +158,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6fc7d17260094c320800000000000000
-      internalID: 2577343242863213814
+      spriteID: 45734ec9ef45b3d50800000000000000
+      internalID: 6718056721683855188
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: MC - idle 1_5
+      name: MC Idle Sheet_2
       rect:
         serializedVersion: 2
-        x: 299
+        x: 388
         y: 0
-        width: 34
-        height: 86
+        width: 162
+        height: 188
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -279,8 +180,118 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 671d7cb6d143dc7f0800000000000000
-      internalID: -590758675148713610
+      spriteID: 3a8f6733c59fbcfe0800000000000000
+      internalID: -1167565503976769373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MC Idle Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 0
+        width: 168
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e49ef3b39cf48020800000000000000
+      internalID: 2343275417449698535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MC Idle Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 0
+        width: 169
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 536f2461d624ff380800000000000000
+      internalID: -8935350099387419083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MC Idle Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 0
+        width: 160
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f96a0ae123aa9030800000000000000
+      internalID: 3502291026289781236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MC Idle Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 0
+        width: 160
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9517d52e0c24cf0800000000000000
+      internalID: -269440949225956931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MC Idle Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 0
+        width: 160
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e618aa6d72e61e7a0800000000000000
+      internalID: -6349672882231410322
       vertices: []
       indices: 
       edges: []
@@ -299,12 +310,14 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      MC - idle 1_0: 2993172375036215164
-      MC - idle 1_1: -5039019881720508396
-      MC - idle 1_2: -3053420412873021859
-      MC - idle 1_3: -5034587577441981195
-      MC - idle 1_4: 2577343242863213814
-      MC - idle 1_5: -590758675148713610
+      MC Idle Sheet_0: -3228531860759255266
+      MC Idle Sheet_1: 6718056721683855188
+      MC Idle Sheet_2: -1167565503976769373
+      MC Idle Sheet_3: 2343275417449698535
+      MC Idle Sheet_4: -8935350099387419083
+      MC Idle Sheet_5: 3502291026289781236
+      MC Idle Sheet_6: -269440949225956931
+      MC Idle Sheet_7: -6349672882231410322
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
