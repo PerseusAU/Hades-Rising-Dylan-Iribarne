@@ -13,6 +13,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 3688539205300502085, guid: 4a9fbece88ef4cc498fb25e8e18f9951, type: 3}
     - target: {fileID: 3685594692577444799, guid: 71ae10596454c5944b1a9cabfa8f43bc, type: 3}
+      propertyPath: spawnInterval
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3685594692577444799, guid: 71ae10596454c5944b1a9cabfa8f43bc, type: 3}
       propertyPath: spawnParticlePrefab
       value: 
       objectReference: {fileID: 2691316122932064202, guid: 5d4a0bb52a7c591418163a84030a753f, type: 3}
