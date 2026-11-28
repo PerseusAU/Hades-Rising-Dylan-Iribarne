@@ -1,0 +1,46 @@
+{
+    "version": 1,
+    "name": "CutsceneControls",
+    "maps": [
+        {
+            "name": "Cutscene",
+            "id": "e79bf791-08a5-4cb2-b4be-1da28cd19ca8",
+            "actions": [
+                {
+                    "name": "Advance",
+                    "type": "Button",
+                    "id": "23781dfa-3646-414d-80ce-742ccedeb5f8",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "c235f8b7-2e44-4f0d-9477-df44fe8852ac",
+                    "path": "<Keyboard>/space",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Advance",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "cbc7bfa8-168f-4a9f-86e5-66df565e029f",
+                    "path": "<Mouse>/leftButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Advance",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

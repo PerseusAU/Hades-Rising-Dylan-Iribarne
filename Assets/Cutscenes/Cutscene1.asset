@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2786232a305c1db4986e4bac8b28d661, type: 3}
+  m_Name: Cutscene1
+  m_EditorClassIdentifier: 
+  steps:
+  - dialogueLine: Athens, Greece.
+    backgroundImage: {fileID: -9216049406650574239, guid: bf4819ac1f82afc42a68198a2517e2ff, type: 3}
+  - dialogueLine: The final Battle of the Peloponnesian War ended just days ago.
+    backgroundImage: {fileID: 0}
+  - dialogueLine: You are a Spartan solider.
+    backgroundImage: {fileID: 0}
+  - dialogueLine: You won the war.
+    backgroundImage: {fileID: 0}
+  - dialogueLine: But at what cost?
+    backgroundImage: {fileID: 5255793026982738852, guid: 5add8170a3c2ae34eb42a01319e80f41, type: 3}
+  - dialogueLine: The entire fleet you sailed with was wiped out in the battle.
+    backgroundImage: {fileID: 0}
+  - dialogueLine: Friends...
+    backgroundImage: {fileID: -7356463332700351213, guid: 58aded1894dbf1f42b6bf7bceae0122c, type: 3}
+  - dialogueLine: Fathers...
+    backgroundImage: {fileID: 0}
+  - dialogueLine: Sons...
+    backgroundImage: {fileID: 0}
+  - dialogueLine: All buried in the sand or at the bottom of the ocean now.
+    backgroundImage: {fileID: 0}
+  - dialogueLine: So here you are, stranded on an island... If you can even call
+      it that.
+    backgroundImage: {fileID: 0}
+  - dialogueLine: So here you are, stranded on an island... If you can even call
+      it that.
+    backgroundImage: {fileID: 0}
