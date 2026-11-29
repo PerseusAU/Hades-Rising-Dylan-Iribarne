@@ -271,7 +271,7 @@ MonoBehaviour:
   playerKills: {fileID: 0}
   coinPrefab: {fileID: 5612716690806517058, guid: b4a1302468ac2b240b964808c28c07ee, type: 3}
   coinsToDrop: 1
-  coinDropChance: 0.5
+  coinDropChance: 1
   coinSpreadRadius: 0.5
   spriteRenderer: {fileID: 0}
   useHitFlash: 1

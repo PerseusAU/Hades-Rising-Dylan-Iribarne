@@ -44,9 +44,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9b781c3cb593aed4ba465b9987daa0ae, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  currentCutscene: {fileID: 0}
-  nextSceneName: 
+  currentCutscene: {fileID: 11400000, guid: 8f71f3c00b2247a43850c3a13e577497, type: 2}
+  nextSceneName: Level 2
   advanceAction: {fileID: -166111864651311518, guid: 0b177907097a7dc40bd691205468c508, type: 3}
   backgroundDisplay: {fileID: 0}
+  portraitDisplay: {fileID: 0}
+  speakerNameText: {fileID: 0}
   dialogueText: {fileID: 0}
-  typingSpeed: 0.1
+  typingSpeed: 0.02

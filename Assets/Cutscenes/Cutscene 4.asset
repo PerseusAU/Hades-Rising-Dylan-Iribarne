@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2786232a305c1db4986e4bac8b28d661, type: 3}
+  m_Name: Cutscene 4
+  m_EditorClassIdentifier: 
+  steps:
+  - speakerName: Zeus
+    portraitImage: {fileID: 3049712268025707273, guid: 9ba427deed14d824aaf6d0cdc8b70daf, type: 3}
+    dialogueLine: I'm Impressed.
+    backgroundImage: {fileID: 1313942972730354439, guid: 872a3a53caa853745bf40dd1d1326a60, type: 3}
+  - speakerName: Zeus
+    portraitImage: {fileID: 3049712268025707273, guid: 9ba427deed14d824aaf6d0cdc8b70daf, type: 3}
+    dialogueLine: Charon doesn't speak but he knows his job. He'll ferry you across
+      the Styx safely.
+    backgroundImage: {fileID: 1313942972730354439, guid: 872a3a53caa853745bf40dd1d1326a60, type: 3}
+  - speakerName: Zeus
+    portraitImage: {fileID: 3049712268025707273, guid: 9ba427deed14d824aaf6d0cdc8b70daf, type: 3}
+    dialogueLine: One final task...
+    backgroundImage: {fileID: 1313942972730354439, guid: 872a3a53caa853745bf40dd1d1326a60, type: 3}
+  - speakerName: Zeus
+    portraitImage: {fileID: 3049712268025707273, guid: 9ba427deed14d824aaf6d0cdc8b70daf, type: 3}
+    dialogueLine: Find and defeat my brother... Hades
+    backgroundImage: {fileID: 8175643707501567284, guid: db47d190be72e3845b8191859f93ebe5, type: 3}
+  - speakerName: Zeus
+    portraitImage: {fileID: 3049712268025707273, guid: 9ba427deed14d824aaf6d0cdc8b70daf, type: 3}
+    dialogueLine: I won't be able to help you here. Hades is preventing me from communicating
+      with you
+    backgroundImage: {fileID: 8175643707501567284, guid: db47d190be72e3845b8191859f93ebe5, type: 3}
+  - speakerName: Zeus
+    portraitImage: {fileID: 3049712268025707273, guid: 9ba427deed14d824aaf6d0cdc8b70daf, type: 3}
+    dialogueLine: A little further and you'll be completely cut off from me.
+    backgroundImage: {fileID: 8175643707501567284, guid: db47d190be72e3845b8191859f93ebe5, type: 3}
+  - speakerName: Zeus
+    portraitImage: {fileID: 3049712268025707273, guid: 9ba427deed14d824aaf6d0cdc8b70daf, type: 3}
+    dialogueLine: Best of luck.
+    backgroundImage: {fileID: 8175643707501567284, guid: db47d190be72e3845b8191859f93ebe5, type: 3}
+  - speakerName: ???
+    portraitImage: {fileID: 0}
+    dialogueLine: So they've sent you? A weak mortal.
+    backgroundImage: {fileID: 8175643707501567284, guid: db47d190be72e3845b8191859f93ebe5, type: 3}
+  - speakerName: Hades
+    portraitImage: {fileID: 2990820265922208885, guid: 2b44c04a929c4de418ac18e67aded268, type: 3}
+    dialogueLine: Come then, put your strength to the test little one.
+    backgroundImage: {fileID: 8175643707501567284, guid: db47d190be72e3845b8191859f93ebe5, type: 3}
