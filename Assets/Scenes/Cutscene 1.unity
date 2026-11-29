@@ -904,13 +904,25 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1004581800177895645, guid: ec45feb21a9073e49a2588ec826f6b59, type: 3}
+      propertyPath: typingSpeed
+      value: 0.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 1004581800177895645, guid: ec45feb21a9073e49a2588ec826f6b59, type: 3}
       propertyPath: dialogueText
       value: 
       objectReference: {fileID: 1206162968}
     - target: {fileID: 1004581800177895645, guid: ec45feb21a9073e49a2588ec826f6b59, type: 3}
+      propertyPath: nextSceneName
+      value: Cutscene 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1004581800177895645, guid: ec45feb21a9073e49a2588ec826f6b59, type: 3}
       propertyPath: currentCutscene
       value: 
       objectReference: {fileID: 11400000, guid: 3200c0926cf47e04e8ff0eac7b115639, type: 2}
+    - target: {fileID: 1004581800177895645, guid: ec45feb21a9073e49a2588ec826f6b59, type: 3}
+      propertyPath: speakerNameText
+      value: 
+      objectReference: {fileID: 2098422549}
     - target: {fileID: 1004581800177895645, guid: ec45feb21a9073e49a2588ec826f6b59, type: 3}
       propertyPath: backgroundDisplay
       value: 

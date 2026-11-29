@@ -47,8 +47,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dce7decdfc3dfc8468211d44f6a1e247, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  nextLevelSceneName: Level 2
+  nextLevelSceneName: Cutscene 3
   playerTag: Player
+  freezePlayerOnEnter: 1
+  movementScriptName: PlayerMovement
+  fadeDuration: 1
+  fadeColor: {r: 0, g: 0, b: 0, a: 1}
 --- !u!212 &6634030879915289890
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -118,6 +122,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   nextLevelSceneName: Level 2
   playerTag: Player
+  freezePlayerOnEnter: 1
+  movementScriptName: PlayerMovement
+  fadeDuration: 1
+  fadeColor: {r: 0, g: 0, b: 0, a: 1}
 --- !u!58 &6843957736771594606
 CircleCollider2D:
   m_ObjectHideFlags: 0

@@ -19,6 +19,7 @@ public class GameManager : MonoBehaviour
     [Header("Portal Settings")]
     public GameObject portalPrefab;
     public Vector3 portalSpawnPosition = Vector3.zero;
+    public PortalIndicator portalIndicator; // Reference to UI arrow script
 
     [Header("Spawner Tracking")]
     public int spawnerCount = 0;
@@ -152,20 +153,29 @@ public class GameManager : MonoBehaviour
         {
             Debug.Log("GameManager: Spawners Remaining:" + spawnerCount);
         }
-//This adds a chedck each time a spawner dies,
-//If spawner count is 0 the portal to level 2 will spawn
+
+        // This adds a check each time a spawner dies,
+        // If spawner count is 0 the portal to level 2 will spawn
         if (spawnerCount <= 0)
         {
             isLevelCompleting = true;
             SpawnPortal();
         }
     }
+
     // Function to spawn level 2 portal
     private void SpawnPortal()
     {
         if (portalPrefab != null)
         {
-            Instantiate(portalPrefab, portalSpawnPosition, Quaternion.identity);
+            // Store the newly created portal in a variable called 'spawnedPortal'
+            GameObject spawnedPortal = Instantiate(portalPrefab, portalSpawnPosition, Quaternion.identity);
+
+            // Tell the UI arrow to turn on and point at the spawned portal
+            if (portalIndicator != null)
+            {
+                portalIndicator.ShowArrow(spawnedPortal.transform);
+            }
 
             if (showDebugLogs)
             {

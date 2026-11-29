@@ -9,6 +9,12 @@ EditorBuildSettings:
     path: Assets/Scenes/Main Menu.unity
     guid: 6ad8600d9e7d3d94abf59fc42942e534
   - enabled: 1
+    path: Assets/Scenes/Cutscene 1.unity
+    guid: c4eca117d08a4584086587331c32a289
+  - enabled: 1
+    path: Assets/Scenes/Cutscene 2.unity
+    guid: 91099155c8340cb4ba41262820d3988a
+  - enabled: 1
     path: Assets/Scenes/Main Game.unity
     guid: 2cda990e2423bbf4892e6590ba056729
   - enabled: 1

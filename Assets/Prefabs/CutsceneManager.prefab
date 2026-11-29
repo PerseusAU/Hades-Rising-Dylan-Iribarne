@@ -49,4 +49,4 @@ MonoBehaviour:
   advanceAction: {fileID: -166111864651311518, guid: 0b177907097a7dc40bd691205468c508, type: 3}
   backgroundDisplay: {fileID: 0}
   dialogueText: {fileID: 0}
-  typingSpeed: 0.03
+  typingSpeed: 0.1

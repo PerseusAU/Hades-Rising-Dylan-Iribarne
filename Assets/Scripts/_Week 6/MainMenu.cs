@@ -1,25 +1,20 @@
-using UnityEngine;
-using UnityEngine.SceneManagement;
+using UnityEngine; // Imports core Unity engine features
+using UnityEngine.SceneManagement; // Needed to switch between scenes
 
-public class MainMenu : MonoBehaviour
+public class MainMenu : MonoBehaviour // Attached to an object in your Main Menu scene
 {
-    // Complete each section marked TODO.
-
-    [Header("Scene")]
-    public string firstSceneName = "Main Game";
+    [Header("Scene")] // Adds a bold header in the Unity Inspector
+    public string firstSceneName = "Cutscene 1"; // Stores the scene name so you can edit it in the Inspector
 
     // Hook this function up to the Play UI Button.
-    public void LoadScene()
+    public void LoadScene() // Public method that your Start/Play button will call
     {
-        // TODO: Load the scene stored in firstSceneName.
-        SceneManager.LoadScene("Main Game");
-
+        SceneManager.LoadScene(firstSceneName); // Uses the variable above instead of hardcoded text
     }
 
     // Hook this function up to the Quit UI Button.
-    public void QuitGame()
+    public void QuitGame() // Public method that your Quit button will call
     {
-        // Quit the application.
-        Application.Quit();
+        Application.Quit(); // Closes the built game (note: this does not stop Play Mode inside the Unity Editor)
     }
 }
