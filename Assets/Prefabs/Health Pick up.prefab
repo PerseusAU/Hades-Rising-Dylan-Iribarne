@@ -78,7 +78,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 5
   m_Sprite: {fileID: 4821341742569246818, guid: 20fc8608d8122754e96c114108ec240f, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -148,7 +148,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54792a63450a3514db8ce19575f47911, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealthTouchEffect
-  healthChange: 5
+  healthChange: 2
   destroyAfterTouch: 1
   audioSource: {fileID: 0}
   touchSound: {fileID: 0}

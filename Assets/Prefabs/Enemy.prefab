@@ -225,7 +225,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1583d0b3ebeb955459dd8cd5ab31d96a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  moveSpeed: 3
+  moveSpeed: 3.5
   target: {fileID: 0}
   animator: {fileID: 0}
   isMovingParameter: isMoving
@@ -243,7 +243,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1583d0b3ebeb955459dd8cd5ab31d96a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyChase
-  moveSpeed: 3
+  moveSpeed: 3.5
   target: {fileID: 0}
   animator: {fileID: 0}
   isMovingParameter: isMoving

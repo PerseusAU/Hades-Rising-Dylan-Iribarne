@@ -26,7 +26,7 @@ public class EnemyHealth : MonoBehaviour
     public int coinsToDrop = 1;
 
     [Range(0f, 1f)]
-    public float coinDropChance = 0.5f;
+    public float coinDropChance = 0.9f;
 
     public float coinSpreadRadius = 0.5f;
 
