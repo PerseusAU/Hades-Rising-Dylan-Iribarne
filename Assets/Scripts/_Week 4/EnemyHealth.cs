@@ -165,7 +165,7 @@ public class EnemyHealth : MonoBehaviour
 
 
         // TODO: Call the function that plays the enemy's hit feedback.
-        StartCoroutine(FlashOnHit());
+        PlayHitFeedback();
 
 
         // TODO: Check whether the enemy's current health is 0 or less.

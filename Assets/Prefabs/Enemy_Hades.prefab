@@ -16,6 +16,10 @@ PrefabInstance:
       propertyPath: contactDamage
       value: 5
       objectReference: {fileID: 0}
+    - target: {fileID: -2763483081581979620, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
+      propertyPath: knockbackDistance
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: -1382355918685280040, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
       propertyPath: moveSpeed
       value: 1.5
@@ -24,6 +28,10 @@ PrefabInstance:
       propertyPath: spriteRenderer
       value: 
       objectReference: {fileID: 1802769720417537379}
+    - target: {fileID: 1220838741485322086, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 2248978954845707533, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
       propertyPath: m_LocalPosition.x
       value: 42.012417
@@ -84,13 +92,17 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -2712555980862169630, guid: 8be35dbe4c0bcd64197832986a7a6105, type: 3}
+    - target: {fileID: 6703422934471519277, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7028387964393524517, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
       propertyPath: maxHP
       value: 70
       objectReference: {fileID: 0}
     - target: {fileID: 7028387964393524517, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
       propertyPath: coinDropChance
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7028387964393524517, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
       propertyPath: spriteRenderer
@@ -100,6 +112,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Enemy_Hades
       objectReference: {fileID: 0}
+    - target: {fileID: 8207825158515281786, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 3448121597785604173, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
     m_RemovedGameObjects: []
@@ -108,6 +124,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8207825158515281786, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7533776851140494816}
+    - targetCorrespondingSourceObject: {fileID: 8207825158515281786, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1405913500300843870}
+    - targetCorrespondingSourceObject: {fileID: 8207825158515281786, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7320503360073485306}
   m_SourcePrefab: {fileID: 100100000, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
 --- !u!212 &1802769720417537379 stripped
 SpriteRenderer:
@@ -156,3 +178,57 @@ CapsuleCollider2D:
   m_Offset: {x: 0, y: -0.07588759}
   m_Size: {x: 1.2336063, y: 2.9225512}
   m_Direction: 0
+--- !u!114 &1405913500300843870
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3885449072762531380}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ebd7482e2a0e524980800e12805e40a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  portalTarget: {fileID: 6572463071293914179}
+  mainCamera: {fileID: 0}
+  trackOnStart: 1
+  edgePadding: 60
+  bobSpeed: 5
+  bobDistance: 8
+--- !u!114 &7320503360073485306
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3885449072762531380}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 44e48f30d06488941afc73cbe51327fe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  initialSpawnDelay: 10
+  spawnCooldown: 10
+  spawnRadius: 1.5
+  minionsPerSpawn: 4
+  maxActiveMinions: 16
+  minionPrefabs:
+  - {fileID: 8207825158515281786, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
+  - {fileID: 8207825158515281786, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
+  - {fileID: 8207825158515281786, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
+  - {fileID: 8207825158515281786, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
+  aoeHealthThreshold: 35
+  aoeCooldown: 8
+  aoeWindupTime: 2
+  aoeRadius: 3.5
+  aoeDamage: 5
+  aoeVisualPrefab: {fileID: 0}
+  audioSource: {fileID: 0}
+  aoeSound: {fileID: 0}
+  summonSound: {fileID: 8300000, guid: 04d02be680694854a8edbc8bf579b760, type: 3}
+--- !u!4 &6572463071293914179 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2248978954845707533, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
+  m_PrefabInstance: {fileID: 4901022670129258830}
+  m_PrefabAsset: {fileID: 0}

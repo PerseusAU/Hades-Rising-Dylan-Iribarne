@@ -269,7 +269,7 @@ MonoBehaviour:
   playerExperience: {fileID: 0}
   playerMoney: {fileID: 0}
   playerKills: {fileID: 0}
-  coinPrefab: {fileID: 5612716690806517058, guid: b4a1302468ac2b240b964808c28c07ee, type: 3}
+  coinPrefab: {fileID: 8700459665397676092, guid: 5edd4463e41961f40bea4ff0e92074c2, type: 3}
   coinsToDrop: 1
   coinDropChance: 1
   coinSpreadRadius: 0.5
@@ -301,7 +301,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyDamageOnTouch
   contactDamage: 1
   applyKnockback: 1
-  knockbackDistance: 0.5
+  knockbackDistance: 1
   audioSource: {fileID: -745724542126164848}
   hitSound: {fileID: 8300000, guid: 0f5a45f6cc2087f488113e76105a616d, type: 3}
   hitSoundVolume: 1
