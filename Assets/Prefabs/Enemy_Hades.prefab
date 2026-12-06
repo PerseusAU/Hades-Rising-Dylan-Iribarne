@@ -28,6 +28,10 @@ PrefabInstance:
       propertyPath: spriteRenderer
       value: 
       objectReference: {fileID: 1802769720417537379}
+    - target: {fileID: -745724542126164848, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
+      propertyPath: m_Volume
+      value: 0.411
+      objectReference: {fileID: 0}
     - target: {fileID: 1220838741485322086, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
       propertyPath: m_Layer
       value: 8
@@ -94,11 +98,11 @@ PrefabInstance:
       objectReference: {fileID: -2712555980862169630, guid: 8be35dbe4c0bcd64197832986a7a6105, type: 3}
     - target: {fileID: 6703422934471519277, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
       propertyPath: m_SortingOrder
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7028387964393524517, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
       propertyPath: maxHP
-      value: 70
+      value: 100
       objectReference: {fileID: 0}
     - target: {fileID: 7028387964393524517, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
       propertyPath: coinDropChance
@@ -214,18 +218,16 @@ MonoBehaviour:
   minionsPerSpawn: 4
   maxActiveMinions: 16
   minionPrefabs:
-  - {fileID: 8207825158515281786, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
-  - {fileID: 8207825158515281786, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
-  - {fileID: 8207825158515281786, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
-  - {fileID: 8207825158515281786, guid: 8ff923f66ffef6a48a59aea7c62edb6c, type: 3}
-  aoeHealthThreshold: 35
+  - {fileID: 3688539205300502085, guid: 4a9fbece88ef4cc498fb25e8e18f9951, type: 3}
+  aoeHealthThreshold: 50
   aoeCooldown: 8
   aoeWindupTime: 2
   aoeRadius: 3.5
-  aoeDamage: 5
-  aoeVisualPrefab: {fileID: 0}
+  aoeDamage: 8
+  aoeVisualPrefab: {fileID: 1227504597053220768, guid: 3a90be629959de542a1bc22302cfad8a, type: 3}
+  aoeExplosionPrefab: {fileID: 2866824447529606938, guid: 72f65cc6119c6844a93c96b8213a482a, type: 3}
   audioSource: {fileID: 0}
-  aoeSound: {fileID: 0}
+  aoeSound: {fileID: 8300000, guid: d4818dec5722ed04b95dda86ceaceee0, type: 3}
   summonSound: {fileID: 8300000, guid: 04d02be680694854a8edbc8bf579b760, type: 3}
 --- !u!4 &6572463071293914179 stripped
 Transform:

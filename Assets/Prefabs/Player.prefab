@@ -299,7 +299,7 @@ Canvas:
   m_AdditionalShaderChannelsFlag: 0
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 5
   m_TargetDisplay: 0
 --- !u!114 &4682236808222941215
 MonoBehaviour:
@@ -499,11 +499,11 @@ MonoBehaviour:
   audioSource: {fileID: 8100175431242581878}
   damageSound: {fileID: 8300000, guid: 32fa9af2ab6c5bb47b205ba0d34dc589, type: 3}
   healSound: {fileID: 8300000, guid: b6cbb05977f10374c999db6ff173c1b0, type: 3}
-  deathSound: {fileID: 8300000, guid: 720e685a6942048459e0dcdd79dc2d5c, type: 3}
-  animator: {fileID: 0}
+  deathSound: {fileID: 8300000, guid: af6d586fcdc703c4281c721d390f0a19, type: 3}
+  animator: {fileID: 3239984985821768729}
   useDeathAnimation: 1
   deathAnimationName: Death
-  deathDelay: 1.2
+  deathDelay: 1
   disableMovementOnDeath: 1
   disableAttackOnDeath: 1
   movement: {fileID: 0}
@@ -824,7 +824,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -844,7 +844,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 1
+  m_SortingOrder: 5
   m_Sprite: {fileID: -3228531860759255266, guid: edd935a4097d49f46b5abdc691d328a7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0

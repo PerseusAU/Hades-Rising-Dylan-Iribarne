@@ -8,16 +8,17 @@ public class HadesAbilities : MonoBehaviour
     public float spawnCooldown = 10f;
     public float spawnRadius = 1.5f;
     public int minionsPerSpawn = 4;
-    public int maxActiveMinions = 12;
+    public int maxActiveMinions = 16;
     public GameObject[] minionPrefabs;
 
     [Header("Area of Effect Attack (Phase 2)")]
     public int aoeHealthThreshold = 35;
-    public float aoeCooldown = 6f;
-    public float aoeWindupTime = 1f;
+    public float aoeCooldown = 8f;
+    public float aoeWindupTime = 2f;
     public float aoeRadius = 3.5f;
-    public int aoeDamage = 2;
+    public int aoeDamage = 3;
     public GameObject aoeVisualPrefab;
+    public GameObject aoeExplosionPrefab;
 
     [Header("Audio Feedback")]
     public AudioSource audioSource;
@@ -26,19 +27,16 @@ public class HadesAbilities : MonoBehaviour
 
     private Animator animator;
     private EnemyHealth hadesHealth;
-    private int currentMinionCount = 0;
     private SpriteRenderer spriteRenderer;
+    private int currentMinionCount = 0;
 
     private void Awake()
     {
-        spriteRenderer = GetComponentInChildren(typeof(SpriteRenderer)) as SpriteRenderer;
         animator = GetComponent(typeof(Animator)) as Animator;
         hadesHealth = GetComponent(typeof(EnemyHealth)) as EnemyHealth;
+        spriteRenderer = GetComponentInChildren(typeof(SpriteRenderer)) as SpriteRenderer;
 
-        if (audioSource == null)
-        {
-            audioSource = GetComponent(typeof(AudioSource)) as AudioSource;
-        }
+        if (audioSource == null) audioSource = GetComponent(typeof(AudioSource)) as AudioSource;
     }
 
     private void Start()
@@ -55,17 +53,14 @@ public class HadesAbilities : MonoBehaviour
         {
             if (hadesHealth != null)
             {
-                if (hadesHealth.currentHP == 0) yield break;
+                if (Mathf.Max(hadesHealth.currentHP, 0) == 0) yield break;
             }
 
             if (minionPrefabs != null)
             {
                 if (minionPrefabs.Length != 0)
                 {
-                    if (currentMinionCount != maxActiveMinions)
-                    {
-                        SummonMinionWave();
-                    }
+                    if (currentMinionCount != maxActiveMinions) SummonMinionWave();
                 }
             }
 
@@ -77,17 +72,14 @@ public class HadesAbilities : MonoBehaviour
     {
         int availableSlots = maxActiveMinions - currentMinionCount;
         int amountToSpawn = Mathf.Min(minionsPerSpawn, availableSlots);
-
         if (amountToSpawn == 0) return;
 
         if (animator != null) animator.SetTrigger("Summon");
-
         if (audioSource != null)
         {
             if (summonSound != null) audioSource.PlayOneShot(summonSound);
         }
 
-        // Determine facing direction (assuming Hades faces right by default)
         float facingAngle = 0f;
         if (spriteRenderer != null)
         {
@@ -95,7 +87,6 @@ public class HadesAbilities : MonoBehaviour
         }
         if (transform.localScale.x == -1f) facingAngle = 180f;
 
-        // Spread minions across a 120-degree arc in front of Hades (-60 to +60 degrees)
         float arcSpread = 120f;
         float startAngle = facingAngle - (arcSpread * 0.5f);
         float angleStep = (amountToSpawn == 1) ? 0f : arcSpread / (amountToSpawn - 1);
@@ -103,13 +94,11 @@ public class HadesAbilities : MonoBehaviour
         for (int i = 0; i != amountToSpawn; i++)
         {
             GameObject prefabToSpawn = minionPrefabs[Random.Range(0, minionPrefabs.Length)];
-
             float currentAngle = (amountToSpawn == 1) ? facingAngle : startAngle + (angleStep * i);
             float angleRad = currentAngle * Mathf.Deg2Rad;
             Vector3 offset = new Vector3(Mathf.Cos(angleRad), Mathf.Sin(angleRad), 0f) * spawnRadius;
-            Vector3 spawnPos = transform.position + offset;
 
-            GameObject minion = Instantiate(prefabToSpawn, spawnPos, Quaternion.identity);
+            GameObject minion = Instantiate(prefabToSpawn, transform.position + offset, Quaternion.identity);
             currentMinionCount++;
 
             EnemyHealth minionHealth = minion.GetComponent(typeof(EnemyHealth)) as EnemyHealth;
@@ -120,23 +109,22 @@ public class HadesAbilities : MonoBehaviour
         }
     }
 
-
     private IEnumerator AoeAttackRoutine()
     {
+        yield return null;
+
         while (hadesHealth != null)
         {
-            if (hadesHealth.currentHP == 0) yield break;
+            if (Mathf.Max(hadesHealth.currentHP, 0) == 0) yield break;
             if (Mathf.Max(hadesHealth.currentHP, aoeHealthThreshold) == aoeHealthThreshold) break;
             yield return null;
         }
 
         while (true)
         {
-            yield return new WaitForSeconds(aoeCooldown);
-
             if (hadesHealth != null)
             {
-                if (hadesHealth.currentHP == 0) yield break;
+                if (Mathf.Max(hadesHealth.currentHP, 0) == 0) yield break;
             }
 
             if (animator != null) animator.SetTrigger("CastAoE");
@@ -147,13 +135,37 @@ public class HadesAbilities : MonoBehaviour
                 warning = Instantiate(aoeVisualPrefab, transform.position, Quaternion.identity);
             }
 
-            yield return new WaitForSeconds(aoeWindupTime);
+            float elapsed = 0f;
+            float fullDiameter = aoeRadius * 2f;
+            while (elapsed != aoeWindupTime)
+            {
+                elapsed = Mathf.Min(elapsed + Time.deltaTime, aoeWindupTime);
+
+                if (hadesHealth != null)
+                {
+                    if (Mathf.Max(hadesHealth.currentHP, 0) == 0)
+                    {
+                        if (warning != null) Destroy(warning);
+                        yield break;
+                    }
+                }
+
+                if (warning != null)
+                {
+                    warning.transform.position = transform.position;
+                    float currentScale = Mathf.Lerp(0.1f, fullDiameter, elapsed / aoeWindupTime);
+                    warning.transform.localScale = new Vector3(currentScale, currentScale, 1f);
+                }
+
+                yield return null;
+            }
 
             if (warning != null) Destroy(warning);
 
-            if (hadesHealth != null)
+            if (aoeExplosionPrefab != null)
             {
-                if (hadesHealth.currentHP == 0) yield break;
+                GameObject explosion = Instantiate(aoeExplosionPrefab, transform.position, Quaternion.identity);
+                Destroy(explosion, 2f);
             }
 
             if (audioSource != null)
@@ -169,22 +181,12 @@ public class HadesAbilities : MonoBehaviour
                     PlayerHealth playerHealth = hit.GetComponent(typeof(PlayerHealth)) as PlayerHealth;
                     if (playerHealth != null)
                     {
-                        if (!playerHealth.isDead)
-                        {
-                            playerHealth.TakeDamage(aoeDamage);
-                        }
+                        if (!playerHealth.isDead) playerHealth.TakeDamage(aoeDamage);
                     }
                 }
             }
+
+            yield return new WaitForSeconds(aoeCooldown);
         }
-    }
-
-    private void OnDrawGizmosSelected()
-    {
-        Gizmos.color = Color.yellow;
-        Gizmos.DrawWireSphere(transform.position, spawnRadius);
-
-        Gizmos.color = Color.red;
-        Gizmos.DrawWireSphere(transform.position, aoeRadius);
     }
 }
