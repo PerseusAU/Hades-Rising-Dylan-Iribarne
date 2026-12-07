@@ -17,7 +17,7 @@ GameObject:
   - component: {fileID: 3685594692577444799}
   - component: {fileID: 8727790617358348626}
   - component: {fileID: 3460540181480415754}
-  m_Layer: 6
+  m_Layer: 8
   m_Name: Spawner_Skeleton
   m_TagString: Enemy
   m_Icon: {fileID: 0}

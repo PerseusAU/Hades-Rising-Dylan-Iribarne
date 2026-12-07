@@ -73526,7 +73526,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1150164225670116432, guid: 4a60b5e7df7ba234a9e74a1d3582481f, type: 3}
       propertyPath: m_Intensity
-      value: 0.6
+      value: 0.4
       objectReference: {fileID: 0}
     - target: {fileID: 1864557364859012567, guid: 4a60b5e7df7ba234a9e74a1d3582481f, type: 3}
       propertyPath: m_Name

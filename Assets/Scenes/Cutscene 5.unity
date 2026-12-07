@@ -308,7 +308,7 @@ PrefabInstance:
       objectReference: {fileID: 1530973333}
     - target: {fileID: 1004581800177895645, guid: ec45feb21a9073e49a2588ec826f6b59, type: 3}
       propertyPath: nextSceneName
-      value: Main Menu
+      value: Credits
       objectReference: {fileID: 0}
     - target: {fileID: 1004581800177895645, guid: ec45feb21a9073e49a2588ec826f6b59, type: 3}
       propertyPath: currentCutscene
